@@ -24,7 +24,6 @@ const staticPages = [
   { url: '/terms', changefreq: 'yearly', priority: '0.3' },
 
   // Property services - highest priority
-  { url: '/property-care-plans', changefreq: 'monthly', priority: '0.95' },
   { url: '/property-setup-cabo', changefreq: 'monthly', priority: '0.90' },
   { url: '/vacation-rental-setup-cabo', changefreq: 'monthly', priority: '0.90' },
 

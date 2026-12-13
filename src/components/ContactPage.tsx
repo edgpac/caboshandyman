@@ -91,7 +91,7 @@ const ContactPage = () => {
             <div className="flex items-center justify-center gap-2">
               <AlertCircle className="w-5 h-5" />
               <p className="font-semibold">
-                EMERGENCY? Call or WhatsApp +52 612 169 8328 (24/7 for Property Care members, Mon–Sat 8am–6pm for non-members)
+                EMERGENCY? Call or WhatsApp +52 612 169 8328 (Mon–Sat 8am–6pm)
               </p>
             </div>
           </div>
@@ -180,11 +180,7 @@ const ContactPage = () => {
                                                     <p>Sunday: Closed</p>
                           <div className="bg-yellow-50 border-l-4 border-yellow-500 p-3 mt-3 rounded text-sm">
                             <h4 className="font-bold text-gray-800 mb-1">Emergency Service Hours</h4>
-                            <p className="text-gray-700"><strong>Property Care Members:</strong> 24/7 emergency service</p>
-                            <p className="text-gray-700"><strong>Non-Members:</strong> Mon–Sat 8am–6pm emergency service</p>
-                            <p className="text-xs text-gray-600 mt-1">
-                              For 24/7 access, <a href="/property-care-plans" className="text-teal-600 hover:underline">join Property Care</a>.
-                            </p>
+                            <p className="text-gray-700"><strong>Emergency service:</strong> Mon–Sat 8am–6pm</p>
                           </div>
                         </div>
                       </div>

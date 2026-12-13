@@ -191,11 +191,10 @@ export default function ACCondensationLineCleaningCaboArticle() {
         flooring — and mold can start forming within 24–48 hours of sustained moisture exposure.
       </p>
       <p>
-        Cabos Handyman <a href="/property-care-plans">Property Care Plan members</a> have their
-        AC filters and drain lines checked on a regular maintenance schedule, so small issues get
-        caught before they become water damage claims. If you own property in Cabo that you don't
-        visit year-round, a care plan is worth considering — not just for the AC, but for everything
-        else that quietly deteriorates between visits.
+        Regular checks of AC filters and drain lines catch small issues before they become water
+        damage claims. If you own property in Cabo that you don't visit year-round, scheduled
+        visits are worth considering — not just for the AC, but for everything else that quietly
+        deteriorates between visits.
       </p>
 
       <h2>How Much Does This Service Cost?</h2>
@@ -228,8 +227,6 @@ export default function ACCondensationLineCleaningCaboArticle() {
       <p style={{ fontSize: '0.85rem', color: '#888', fontStyle: 'italic' }}>
         Cabos Handyman provides AC filter cleaning, condensation drain line clearing, and general
         HVAC maintenance throughout Cabo San Lucas, Los Cabos. Service hours are Mon–Sat 8am–6pm.
-        24/7 emergency response is available exclusively for{' '}
-        <a href="/property-care-plans" style={{ color: '#06756b' }}>Property Care Plan members</a>.
       </p>
 
       <script

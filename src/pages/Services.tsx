@@ -174,7 +174,7 @@ export default function ServicesPage() {
         />
         <link rel="canonical" href="https://www.caboshandyman.com/services" />
         <meta property="og:title" content="Handyman Services & Pricing - Cabo San Lucas" />
-        <meta property="og:description" content="70+ handyman services with transparent pricing. Kitchen, bathroom, electrical, plumbing. $60 diagnostic visit. 24/7 emergency service for Property Care members." />
+        <meta property="og:description" content="70+ handyman services with transparent pricing. Kitchen, bathroom, electrical, plumbing. $60 diagnostic visit. Emergency service Mon–Sat." />
         <meta property="og:url" content="https://www.caboshandyman.com/services" />
         <meta property="og:type" content="website" />
         <script type="application/ld+json">
@@ -277,18 +277,6 @@ export default function ServicesPage() {
                 <div className="flex items-center gap-1 text-cyan-600 font-semibold text-sm mt-3"><span>Learn More</span><ArrowRight size={14} /></div>
               </Link>
 
-              <Link to="/property-care-plans" className="bg-gradient-to-br from-purple-50 to-indigo-50 border-2 border-purple-500 rounded-lg p-6 hover:shadow-lg transition-all group">
-                <div className="flex items-center gap-3 mb-3">
-                  <div className="bg-purple-500 w-12 h-12 rounded-full flex items-center justify-center">
-                    <Shield className="text-white" size={24} />
-                  </div>
-                  <h3 className="font-bold text-gray-900 text-lg group-hover:text-purple-600 transition-colors">Property Care</h3>
-                </div>
-                <p className="text-gray-600 mb-3">Preventive maintenance plans. FREE monthly unclog included!</p>
-                <p className="text-purple-600 font-semibold text-sm">From $99/month</p>
-                <div className="flex items-center gap-1 text-purple-600 font-semibold text-sm mt-3"><span>View Plans</span><ArrowRight size={14} /></div>
-              </Link>
-
               <Link to="/handyman-cabo-san-lucas" className="bg-gradient-to-br from-gray-50 to-gray-100 border-2 border-gray-400 rounded-lg p-6 hover:shadow-lg transition-all group">
                 <div className="flex items-center gap-3 mb-3">
                   <div className="bg-gray-600 w-12 h-12 rounded-full flex items-center justify-center">
@@ -380,11 +368,10 @@ export default function ServicesPage() {
           {/* ── PROPERTY & RENTAL ── */}
           <ServiceSection
             title="Property & Rental Management"
-            intro="Whether you're here or abroad, we keep your property in top shape — from day-one setup to monthly care plans."
+            intro="Whether you're here or abroad, we keep your property in top shape — from day-one setup to ongoing upkeep."
           >
             <ServiceCard to="/property-setup-cabo" icon={<Home className="text-teal-600" size={28} />} title="Property Setup" desc="Move-in ready: fans, furniture, TV, more" accent="hover:border-teal-400" />
             <ServiceCard to="/vacation-rental-setup-cabo" icon={<Star className="text-blue-500" size={28} />} title="Vacation Rental" desc="Airbnb & VRBO maintenance contracts" accent="hover:border-blue-400" />
-            <ServiceCard to="/property-care-plans" icon={<Shield className="text-purple-500" size={28} />} title="Property Care Plans" desc="Monthly maintenance + free drain unclog" accent="hover:border-purple-400" />
           </ServiceSection>
 
           <WorkGallery />

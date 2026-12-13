@@ -50,7 +50,6 @@ Core Web Vitals: LCP ~2s, TBT 0ms, CLS 0
 
 - `/` → `MaintenanceMasterHomepage`
 - `/services` → `Services`
-- `/property-care-plans` → `PropertyCarePlans`
 - `/faq` → `FAQ`
 - `/about` → `About`
 - `/contact` → `ContactPage`

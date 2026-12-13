@@ -378,13 +378,6 @@ export default function KitchenServicesCabo() {
                 <h3 className="font-bold text-gray-900 mb-2">Transparent Pricing</h3>
                 <p className="text-gray-600 text-sm">Written estimates, no hidden fees, $60 diagnostic visit includes first hour</p>
               </div>
-              <div className="text-center">
-                <div className="bg-orange-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Clock className="text-orange-600" size={32} />
-                </div>
-                <h3 className="font-bold text-gray-900 mb-2">24/7 Emergency Service for Members</h3>
-                <p className="text-gray-600 text-sm">For urgent kitchen plumbing and electrical emergencies — available to Property Care Plan members</p>
-              </div>
             </div>
           </div>
 
@@ -554,7 +547,7 @@ export default function KitchenServicesCabo() {
                       <strong>Cabo-Specific Delays:</strong> Material availability can be less predictable in Los Cabos than in major US cities. We maintain relationships with local suppliers and can source from the US when needed to minimize delays. Custom items (special-order cabinets, imported countertops) may add 2-4 weeks to the timeline.
                     </p>
                     <p className="mb-3">
-                      <strong>For Vacation Rentals:</strong> We can work around your booking calendar, doing work in phases between guest stays if needed. Premium Property Care members receive priority scheduling to minimize rental income disruption.
+                      <strong>For Vacation Rentals:</strong> We can work around your booking calendar, doing work in phases between guest stays if needed.
                     </p>
                     <p>
                       We provide realistic timelines during the estimate phase and keep you updated throughout the project. Most small repairs and installations (faucets, disposals, lighting) can be completed same-day or next-day.
@@ -655,7 +648,7 @@ export default function KitchenServicesCabo() {
                       <li><strong>August-early September:</strong> Peak hurricane season (material deliveries can be delayed, outdoor work interrupted)</li>
                     </ul>
                     <p>
-                      <strong>That said, we work year-round and can accommodate your schedule.</strong> Property Care members receive priority scheduling regardless of season. Call <a href="tel:+526121698328" className="text-orange-600 hover:underline font-medium">+52 612 169 8328</a> to discuss the best timing for your specific situation.
+                      <strong>That said, we work year-round and can accommodate your schedule.</strong> Call <a href="tel:+526121698328" className="text-orange-600 hover:underline font-medium">+52 612 169 8328</a> to discuss the best timing for your specific situation.
                     </p>
                   </div>
                 )}
@@ -665,159 +658,6 @@ export default function KitchenServicesCabo() {
             )}
           </div>
 
-          {/* Property Care Plans CTA */}
-          <div className="mb-12 bg-gradient-to-br from-purple-50 to-indigo-50 border-2 border-purple-200 rounded-2xl p-8 md:p-12">
-            <div className="max-w-4xl mx-auto">
-              <div className="text-center mb-8">
-                <div className="inline-flex items-center gap-2 bg-purple-100 px-4 py-2 rounded-full mb-4">
-                  <Shield className="text-purple-600" size={20} />
-                  <span className="text-purple-900 font-semibold text-sm">PROTECT YOUR KITCHEN INVESTMENT</span>
-                </div>
-                <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                  Property Care Plans: Keep Your Kitchen in Perfect Condition
-                </h2>
-                <p className="text-xl text-gray-700 leading-relaxed">
-                  After investing thousands in your Cabo kitchen, protect it with regular maintenance. Property Care members get priority service, free monthly drain cleaning, and catch small issues before they become expensive emergencies.
-                </p>
-              </div>
-
-              <div className="grid md:grid-cols-3 gap-6 mb-8">
-
-                {/* Basic Care - $99/mo */}
-                <div className="bg-white rounded-xl p-6 border-2 border-orange-300 shadow-lg">
-                  <div className="text-center mb-4">
-                    <div className="text-3xl font-bold text-orange-600 mb-1">$99/mo</div>
-                    <div className="text-sm text-gray-600">Basic Care</div>
-                  </div>
-                  <ul className="space-y-3 text-sm text-gray-700">
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>1 FREE kitchen drain unclog/month</strong></span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>Monthly inspection</strong> of plumbing, electrical, fixtures</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>15% discount</strong> on all kitchen repairs</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Priority 4-hour emergency response</span>
-                    </li>
-                  </ul>
-                  <p className="mt-4 text-xs text-gray-500 italic">Perfect for homeowners and single properties</p>
-                </div>
-
-                {/* Premium Care - $199/mo - HIGHLIGHTED */}
-                <div className="bg-gradient-to-br from-blue-600 to-cyan-700 rounded-xl p-6 shadow-xl transform scale-105 relative">
-                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-yellow-400 text-gray-900 px-4 py-1 rounded-full text-xs font-bold">
-                    MOST POPULAR
-                  </div>
-                  <div className="text-center mb-4">
-                    <div className="text-3xl font-bold text-white mb-1">$199/mo</div>
-                    <div className="text-sm text-cyan-100">Premium Care</div>
-                  </div>
-                  <ul className="space-y-3 text-sm text-white">
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>2 FREE drain unclogs/month</strong></span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>Bi-monthly inspections</strong> (every 2 weeks)</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>20% discount on repairs</strong></span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span>24/7 emergency service (2-hour response)</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Photo documentation of all work</span>
-                    </li>
-                  </ul>
-                  <p className="mt-4 text-xs text-cyan-100 italic">Best for vacation rentals and remote owners</p>
-                </div>
-
-                {/* Elite Care - $299/mo */}
-                <div className="bg-white rounded-xl p-6 border-2 border-purple-300 shadow-lg">
-                  <div className="text-center mb-4">
-                    <div className="text-3xl font-bold text-purple-600 mb-1">$299/mo</div>
-                    <div className="text-sm text-gray-600">Elite Care</div>
-                  </div>
-                  <ul className="space-y-3 text-sm text-gray-700">
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>UNLIMITED drain unclogs</strong></span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>Weekly inspections</strong></span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>25% discount on repairs</strong></span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>VIP 1-hour emergency response</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>$100/month FREE minor repairs included</span>
-                    </li>
-                  </ul>
-                  <p className="mt-4 text-xs text-gray-500 italic">Ideal for luxury properties and portfolios</p>
-                </div>
-
-              </div>
-
-              {/* ROI Example for Kitchen */}
-              <div className="bg-white rounded-lg p-6 mb-6">
-                <h3 className="font-bold text-gray-900 mb-3 text-center">Why Kitchen Maintenance Pays for Itself</h3>
-                <div className="grid md:grid-cols-2 gap-4 text-sm text-gray-700">
-                  <div>
-                    <p className="font-semibold mb-2">Common Kitchen Repairs (Pay-Per-Call):</p>
-                    <ul className="space-y-1 ml-4">
-                      <li>• Clogged disposal repair: $150-250</li>
-                      <li>• Leaking faucet emergency: $200-300</li>
-                      <li>• Under-sink leak damage: $500-2,000</li>
-                      <li>• <strong>Total: $850-2,550+/year</strong></li>
-                    </ul>
-                  </div>
-                  <div>
-                    <p className="font-semibold mb-2">With Premium Property Care:</p>
-                    <ul className="space-y-1 ml-4">
-                      <li>• <strong>$199/month</strong> = $2,388/year</li>
-                      <li>• 24 FREE drain unclogs: $1,440 value</li>
-                      <li>• Catch leaks early = prevent $2,000 damage</li>
-                      <li>• <strong>Saves hundreds + prevents disasters</strong></li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-
-              {/* CTA Button */}
-              <div className="text-center">
-                <a
-                  href="/property-care-plans"
-                  className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-purple-600 to-indigo-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:from-purple-700 hover:to-indigo-700 transition-all shadow-xl"
-                >
-                  <Shield size={20} />
-                  View All Property Care Plans & Pricing
-                  <ArrowRight size={20} />
-                </a>
-                <p className="mt-4 text-sm text-gray-600">
-                  Questions? Call <a href="tel:+526121698328" className="text-purple-600 hover:underline font-medium">+52 612 169 8328</a> to discuss which plan is right for your property.
-                </p>
-              </div>
-            </div>
-          </div>
 
           {/* Final CTA */}
           <div className="bg-gradient-to-br from-orange-600 to-red-700 rounded-2xl p-8 md:p-12 text-center text-white">

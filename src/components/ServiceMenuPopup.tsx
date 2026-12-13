@@ -397,7 +397,6 @@ export default function ServiceMenuPopup({ isOpen, onClose, projectType, onGetEs
             <ul className="text-sm text-blue-800 space-y-1">
               <li>• Prices shown are starting estimates and may vary based on project complexity</li>
               <li>• Material costs are additional unless specified</li>
-              <li>• 24/7 emergency service for Property Care Plan members</li>
               <li>• All work includes 1-year workmanship warranty</li>
               <li>• Licensed, insured, and bonded in Cabo San Lucas</li>
             </ul>

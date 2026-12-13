@@ -45,8 +45,8 @@ export default function PlumberCaboSanLucas() {
   return (
     <>
       <SEO
-        title="Plumber Cabo San Lucas | 24/7 Emergency Plumbing for Members | Cabos Handyman"
-        description="Professional plumber in Cabo San Lucas with 24/7 emergency service for Property Care members. Licensed plumbers for repairs, installations, water heaters, and drain cleaning. 2-4 hour response time."
+        title="Plumber Cabo San Lucas | Emergency Plumbing | Cabos Handyman"
+        description="Professional plumber in Cabo San Lucas with emergency service Monday–Saturday, 8am–6pm. Licensed plumbers for repairs, installations, water heaters, and drain cleaning. 2-4 hour response time."
         canonicalUrl="/plumber-cabo-san-lucas"
         geoRegion="MX-BCS"
         geoPlacename="Cabo San Lucas"
@@ -69,7 +69,7 @@ export default function PlumberCaboSanLucas() {
               Professional Plumber<br />in Cabo San Lucas
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed">
-              Licensed plumbers for emergency repairs, installations, and maintenance. 24/7 service for Property Care members. Emergency service Mon–Sat 8am–6pm for non-members. Serving Cabo San Lucas in Los Cabos.
+              Licensed plumbers for emergency repairs, installations, and maintenance. Emergency service Mon–Sat 8am–6pm. Serving Cabo San Lucas in Los Cabos.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
@@ -88,7 +88,7 @@ export default function PlumberCaboSanLucas() {
             </div>
             <p className="mt-6 text-white/80 text-lg">
               <Clock className="inline mr-2" size={20} />
-              <strong>2-4 Hour Emergency Response</strong> • 24/7 for Property Care Members
+              <strong>2-4 Hour Emergency Response</strong> • Mon–Sat 8am–6pm
             </p>
           </div>
         </div>
@@ -101,7 +101,7 @@ export default function PlumberCaboSanLucas() {
           {/* Introduction */}
           <div className="prose prose-lg max-w-none mb-12">
             <p className="text-xl text-gray-700 leading-relaxed">
-              Plumbing emergencies don't wait for business hours. A burst pipe at 2 AM, a clogged toilet before guests arrive, or a failed water heater in the middle of summer demands immediate professional help. With over 20 years serving Cabo San Lucas, our licensed plumbers provide 24/7 emergency service for Property Care members with a 2-4 hour response time for critical situations.
+              Plumbing emergencies don't wait for business hours. A burst pipe at 2 AM, a clogged toilet before guests arrive, or a failed water heater in the middle of summer demands immediate professional help. With over 20 years serving Cabo San Lucas, our licensed plumbers provide emergency service Monday–Saturday, 8am–6pm, with a 2-4 hour response time for critical situations.
             </p>
             <p className="text-lg text-gray-600 leading-relaxed">
               From simple repairs to complete system installations, our bilingual team (English/Spanish) handles all plumbing needs for residential, commercial, and vacation rental properties throughout Cabo San Lucas, Los Cabos. We combine local expertise with professional-grade equipment to solve plumbing problems quickly and correctly the first time.
@@ -117,30 +117,6 @@ export default function PlumberCaboSanLucas() {
 
             <div className="grid md:grid-cols-2 gap-6">
 
-              {/* Property Care Members */}
-              <div className="bg-white rounded-lg p-6 border-2 border-green-500 shadow-md">
-                <div className="flex items-center mb-3">
-                  <Shield className="text-green-500 mr-3" size={28} />
-                  <h3 className="text-xl font-bold text-gray-800">Property Care Members</h3>
-                </div>
-                <div className="space-y-2">
-                  <div className="flex items-center text-green-600 font-bold text-lg mb-2">
-                    <CheckCircle2 className="mr-2" size={20} />
-                    24/7 Emergency Service
-                  </div>
-                  <p className="text-gray-700">
-                    Members get priority emergency response ANY TIME - even after midnight:
-                  </p>
-                  <ul className="text-gray-700 space-y-1 ml-6">
-                    <li>• <strong>Elite:</strong> 2-hour response</li>
-                    <li>• <strong>Premium:</strong> 4-hour response</li>
-                    <li>• <strong>Basic:</strong> 4-hour response</li>
-                  </ul>
-                  <p className="text-sm text-green-600 font-semibold mt-3">
-                    No extra fees for after-hours emergencies!
-                  </p>
-                </div>
-              </div>
 
               {/* Non-Members */}
               <div className="bg-white rounded-lg p-6 border-2 border-gray-300 shadow-md">
@@ -157,36 +133,14 @@ export default function PlumberCaboSanLucas() {
                     Same-day emergency service available Monday–Saturday, 8am–6pm.
                   </p>
                   <p className="text-gray-700 mt-2">
-                    <strong>After 6pm:</strong> Emergency service available to Property Care members only for safety reasons.
+                    <strong>Hours:</strong> Monday–Saturday, 8am–6pm.
                   </p>
-                  <div className="bg-yellow-50 rounded p-3 mt-3 text-sm">
-                    <p className="text-gray-700 mb-2">
-                      <strong>Extreme flooding emergency after hours?</strong>
-                    </p>
-                    <p className="text-gray-600">
-                      • $300 emergency callout fee<br/>
-                      • Plus 2x standard service rates<br/>
-                      • Payment required upfront
-                    </p>
-                  </div>
                 </div>
               </div>
 
             </div>
 
             {/* CTA */}
-            <div className="mt-6 text-center bg-white rounded-lg p-4">
-              <p className="text-gray-800 font-bold mb-2">
-                Need 24/7 emergency access? Property Care members save hundreds on emergencies.
-              </p>
-              <a
-                href="/property-care-plans"
-                className="inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-bold rounded-lg hover:from-purple-600 hover:to-indigo-600 transition shadow-lg"
-              >
-                <Shield className="mr-2" size={20} />
-                View Property Care Plans
-              </a>
-            </div>
           </div>
 
           {/* Emergency Banner */}
@@ -529,7 +483,7 @@ export default function PlumberCaboSanLucas() {
                   className="w-full flex items-center justify-between p-6 text-left hover:bg-gray-50 transition-colors"
                 >
                   <span className="text-lg font-semibold text-gray-900 pr-4">
-                    Do you offer 24/7 emergency plumbing service in Cabo San Lucas?
+                    Do you offer emergency plumbing service in Cabo San Lucas?
                   </span>
                   <ChevronDown
                     className={`flex-shrink-0 text-cyan-600 transition-transform ${openQuestion === 'faq1' ? 'rotate-180' : ''}`}
@@ -539,13 +493,13 @@ export default function PlumberCaboSanLucas() {
                 {openQuestion === 'faq1' && (
                   <div className="px-6 pb-6 text-gray-700 leading-relaxed">
                     <p className="mb-3">
-                      Yes! Property Care members receive true 24/7 emergency plumbing service, including after midnight. We provide 2-hour response times for Property Care members.
+                      Yes, Monday through Saturday, 8am–6pm. Our technicians respond to emergencies during those hours.
                     </p>
                     <p className="mb-3">
-                      For non-members, emergency service is available Mon–Sat 8am–6pm for safety reasons. After 6pm, emergency service is available to Property Care members only. For extreme flooding emergencies after hours, non-members can request service for a $300 callout fee plus 2x standard rates.
+                      We do not offer after-hours emergency service.
                     </p>
                     <p>
-                      <strong>Call +52 612 169 8328</strong> for immediate emergency assistance or to join Property Care for 24/7 access.
+                      <strong>Call +52 612 169 8328</strong> for immediate emergency assistance during business hours.
                     </p>
                   </div>
                 )}
@@ -581,7 +535,7 @@ export default function PlumberCaboSanLucas() {
                       <li>Water heater replacement: $400-800</li>
                     </ul>
                     <p>
-                      Parts are billed at cost. Property Care members receive 15-25% discounts on all services. Emergency calls do NOT have inflated pricing—we charge standard rates even at 2am.
+                      Parts are billed at cost. Emergency calls do NOT have inflated pricing—we charge standard rates even at 2am.
                     </p>
                   </div>
                 )}
@@ -613,7 +567,7 @@ export default function PlumberCaboSanLucas() {
                       <li><strong>UV exposure:</strong> Harsh sun degrades plastic pipes and fittings faster</li>
                     </ul>
                     <p>
-                      Our plumbers understand these challenges and use corrosion-resistant materials (PEX, marine-grade fixtures) and proper sealing techniques. Regular inspections through Property Care Plans catch corrosion early before it causes expensive failures.
+                      Our plumbers understand these challenges and use corrosion-resistant materials (PEX, marine-grade fixtures) and proper sealing techniques. Regular inspections catch corrosion early before it causes expensive failures.
                     </p>
                   </div>
                 )}
@@ -680,14 +634,10 @@ export default function PlumberCaboSanLucas() {
                     </p>
                     <ul className="list-disc ml-6 mb-3 space-y-1">
                       <li>Emergency same-day repairs between guest checkouts</li>
-                      <li>Preventive maintenance through Property Care Plans</li>
-                      <li>Monthly inspections to catch issues before guests arrive</li>
+                                            <li>Monthly inspections to catch issues before guests arrive</li>
                       <li>Direct billing to property managers</li>
                       <li>Coordination with cleaning crews and property managers</li>
                     </ul>
-                    <p>
-                      Many Cabo vacation rental owners choose our Premium Property Care Plan ($199/month) for bi-monthly inspections, 2 free drain cleanings per month, and 2-hour emergency response. This prevents costly guest complaints and maintains your property's reputation.
-                    </p>
                   </div>
                 )}
               </div>
@@ -733,167 +683,12 @@ export default function PlumberCaboSanLucas() {
             )}
           </div>
 
-          {/* Property Care Plans CTA */}
-          <div className="mb-12 bg-gradient-to-br from-purple-50 to-indigo-50 border-2 border-purple-200 rounded-2xl p-8 md:p-12">
-            <div className="max-w-4xl mx-auto">
-              <div className="text-center mb-8">
-                <div className="inline-flex items-center gap-2 bg-purple-100 px-4 py-2 rounded-full mb-4">
-                  <Shield className="text-purple-600" size={20} />
-                  <span className="text-purple-900 font-semibold text-sm">PREVENT PLUMBING EMERGENCIES</span>
-                </div>
-                <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                  Property Care Plans:<br />Never Pay Emergency Fees Again
-                </h2>
-                <p className="text-xl text-gray-700 leading-relaxed">
-                  Each plan can be tailored to your property’s needs.
-                </p>
-              </div>
-
-              <div className="grid md:grid-cols-3 gap-6 mb-8">
-                {/* Basic Care */}
-                <div className="bg-white rounded-xl p-6 border-2 border-orange-300 shadow-lg">
-                  <div className="text-center mb-4">
-                    <div className="text-3xl font-bold text-orange-600 mb-1">$99/mo</div>
-                    <div className="text-sm text-gray-600">Basic Care</div>
-                  </div>
-                  <ul className="space-y-3 text-sm text-gray-700">
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>1 FREE unclog/month</strong></span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>24/7 emergency access</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>4-hour emergency response</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>15% off all repairs</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Monthly inspection</span>
-                    </li>
-                  </ul>
-                </div>
-
-                {/* Premium Care - Highlighted */}
-                <div className="bg-gradient-to-br from-blue-600 to-cyan-700 rounded-xl p-6 shadow-xl transform scale-105 relative">
-                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-yellow-400 text-gray-900 px-4 py-1 rounded-full text-xs font-bold">
-                    MOST POPULAR
-                  </div>
-                  <div className="text-center mb-4">
-                    <div className="text-3xl font-bold text-white mb-1">$199/mo</div>
-                    <div className="text-sm text-blue-100">Premium Care</div>
-                  </div>
-                  <ul className="space-y-3 text-sm text-white">
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-white flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>2 FREE unclogs/month</strong></span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-white flex-shrink-0 mt-0.5" size={16} />
-                      <span>24/7 emergency access</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-white flex-shrink-0 mt-0.5" size={16} />
-                      <span>2-hour emergency response</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-white flex-shrink-0 mt-0.5" size={16} />
-                      <span>20% off all repairs</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-white flex-shrink-0 mt-0.5" size={16} />
-                      <span>Bi-monthly inspections</span>
-                    </li>
-                  </ul>
-                </div>
-
-                {/* Elite Care */}
-                <div className="bg-white rounded-xl p-6 border-2 border-purple-300 shadow-lg">
-                  <div className="text-center mb-4">
-                    <div className="text-3xl font-bold text-purple-600 mb-1">$299/mo</div>
-                    <div className="text-sm text-gray-600">Elite Care</div>
-                  </div>
-                  <ul className="space-y-3 text-sm text-gray-700">
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>UNLIMITED unclogs</strong></span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Water Fixture/Faucet Replacements</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>1-hour emergency response</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>25% off all repairs</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>24/7 VIP emergency access</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Weekly inspections</span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 mb-6">
-                <h3 className="font-bold text-gray-900 mb-3 text-center">💰 Why Property Care Pays for Itself</h3>
-                <div className="grid md:grid-cols-2 gap-4 text-sm text-gray-700">
-                  <div>
-                    <p className="font-semibold mb-2">Without Property Care (Pay-Per-Call):</p>
-                    <ul className="space-y-1 ml-4">
-                      <li>• 1 emergency call: $500-800</li>
-                      <li>• 2 drain clogs: $120-240</li>
-                      <li>• No preventive inspections</li>
-                      <li>• <strong>Total: $620-1,040+/year</strong></li>
-                    </ul>
-                  </div>
-                  <div>
-                    <p className="font-semibold mb-2">With Basic Property Care:</p>
-                    <ul className="space-y-1 ml-4">
-                      <li>• <strong>$99/month</strong> = $1,188/year</li>
-                      <li>• Unlimited emergencies: $0</li>
-                      <li>• 12 FREE drain clogs: $720 value</li>
-                      <li>• Monthly inspections prevent issues</li>
-                      <li>• <strong>Save $500+ on first emergency</strong></li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-
-              <div className="text-center">
-                <a
-                  href="/property-care-plans"
-                  className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-purple-600 to-indigo-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:from-purple-700 hover:to-indigo-700 transition-all shadow-xl"
-                >
-                  <Shield size={20} />
-                  View All Property Care Plans & Pricing
-                  <ArrowRight size={20} />
-                </a>
-                <p className="text-sm text-gray-600 mt-4">
-                  Join 200+ Cabo property owners who never worry about plumbing emergencies
-                </p>
-              </div>
-            </div>
-          </div>
 
           {/* Final CTA */}
           <div className="bg-gradient-to-br from-cyan-600 to-blue-700 rounded-2xl p-8 md:p-12 text-center text-white">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Need a Plumber in Cabo San Lucas?</h2>
             <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-              24/7 emergency service with 30-minute response time for Property Care Plan members. Licensed, experienced plumbers ready to help.
+              Licensed, experienced plumbers ready to help.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
@@ -911,7 +706,7 @@ export default function PlumberCaboSanLucas() {
               </a>
             </div>
             <p className="text-cyan-100 mt-6 text-sm">
-              24/7 Emergency Service for Members • 30-Minute Response • Licensed Plumbers • 20+ Years Experience
+              Mon–Sat 8am–6pm Emergency Service • Licensed Plumbers • 20+ Years Experience
             </p>
           </div>
 

@@ -23,7 +23,7 @@ export default function EmergencyPlumbingDrainCleaningCabo() {
         <li><strong>Custom home construction background</strong> — We've installed complete plumbing systems from the ground up</li>
         <li><strong>600+ completed projects</strong> across residential, commercial, and custom home builds</li>
         <li><strong>Cabo San Lucas focused service</strong> — Fast response times in our primary service area</li>
-        <li><strong>24/7 emergency availability</strong> exclusively for <a href="/property-care-plans" className="text-teal-600 hover:underline font-medium">Property Care Plan members</a> — standard hours are Mon–Sat 8am–6pm</li>
+        <li><strong>Emergency service:</strong> Monday–Saturday, 8am–6pm</li>
       </ul>
 
       <h2>Emergency Drain Cleaning in Cabo San Lucas</h2>
@@ -124,7 +124,7 @@ export default function EmergencyPlumbingDrainCleaningCabo() {
 
       <h2>Emergency Plumbing Services</h2>
       <p>
-        Plumbing emergencies don't wait for business hours. Our standard service hours are <strong>Mon–Sat 8am–6pm</strong>. For <a href="/property-care-plans" className="text-teal-600 hover:underline font-medium">Property Care Plan members</a>, we provide 24/7 emergency response — nights, weekends, and holidays included.
+        Plumbing emergencies need quick attention. Our service hours are <strong>Mon–Sat 8am–6pm</strong>, and we respond to emergencies during those hours.
       </p>
 
       <h3>Common Plumbing Emergencies We Handle</h3>
@@ -203,11 +203,7 @@ export default function EmergencyPlumbingDrainCleaningCabo() {
 
       <h2>Preventive Plumbing Maintenance</h2>
       <p>
-        Regular maintenance prevents emergencies and extends the life of your plumbing system. Our{' '}
-        <a href="/property-care-plans" className="text-teal-600 hover:underline font-medium">
-          Property Care Plans
-        </a>
-        {' '}include scheduled plumbing inspections and a free monthly drain unclog — so small problems never become emergencies.
+        Regular maintenance prevents emergencies and extends the life of your plumbing system. Routine checks catch small problems early, so they don't turn into emergencies.
       </p>
 
       <h3>Annual Plumbing Inspection</h3>
@@ -254,12 +250,10 @@ export default function EmergencyPlumbingDrainCleaningCabo() {
         <li><strong>600+ completed projects</strong> — Residential, commercial, and custom builds</li>
       </ul>
 
-      <h3>Emergency Response for Members</h3>
+      <h3>Emergency Response</h3>
       <ul>
-        <li><strong>24/7 availability</strong> exclusively for <a href="/property-care-plans" className="text-teal-600 hover:underline font-medium">Property Care Plan members</a></li>
         <li><strong>Standard hours Mon–Sat 8am–6pm</strong> for all other clients</li>
         <li><strong>Fully equipped</strong> — We arrive with tools and common parts</li>
-        <li><strong>Same rates</strong> — No after-hours premium for members</li>
       </ul>
 
       <h2>Pricing and Diagnostic Visit Information</h2>
@@ -282,21 +276,18 @@ export default function EmergencyPlumbingDrainCleaningCabo() {
         <li><strong>Toilet removal and reinstallation:</strong> $200–350 including new wax ring</li>
         <li><strong>Faucet replacement:</strong> $150–300 (customer-provided fixture)</li>
         <li><strong>Water heater repair:</strong> $200–500 depending on issue</li>
-        <li><strong>After-hours emergency:</strong> Available to members at standard rates — no premium</li>
       </ul>
 
       <h2>Common Plumbing Questions</h2>
 
       <h3>What are your service hours?</h3>
       <p>
-        Standard service hours are <strong>Mon–Sat 8am–6pm</strong>. 24/7 emergency response is a benefit exclusively for{' '}
-        <a href="/property-care-plans" className="text-teal-600 hover:underline font-medium">Property Care Plan members</a>
-        . If you're not yet a member and have an urgent situation, call us and we'll do our best to help.
+        Standard service hours are <strong>Mon–Sat 8am–6pm</strong>. If you have an urgent situation outside those hours, call us and we'll do our best to help.
       </p>
 
       <h3>Do you charge extra for after-hours emergency service?</h3>
       <p>
-        No — members on a Property Care Plan pay the same standard rates regardless of when they call. There is no after-hours premium for members.
+        We don't offer after-hours emergency service, so there is no after-hours fee.
       </p>
 
       <h3>Can you fix a clogged toilet that has a toy stuck in it?</h3>
@@ -316,21 +307,19 @@ export default function EmergencyPlumbingDrainCleaningCabo() {
 
       <h3>Do you offer preventive maintenance to avoid future clogs?</h3>
       <p>
-        Yes — our{' '}
-        <a href="/property-care-plans" className="text-teal-600 hover:underline font-medium">Property Care Plans</a>
-        {' '}include a free monthly drain unclog plus scheduled plumbing inspections, so you're covered before problems start.
+        Yes. Routine plumbing checks catch small problems before they cause clogs, so you're covered before problems start.
       </p>
 
       <h2>Schedule Your Plumbing Service Today</h2>
       <p>
-        Don't wait for a small plumbing problem to become a major one. Whether you need routine drain cleaning, toilet repair, or a complete plumbing installation, <strong>caboshandyman.com</strong> is ready to help — 7am to 6pm daily, and around the clock for members.
+        Don't wait for a small plumbing problem to become a major one. Whether you need routine drain cleaning, toilet repair, or a complete plumbing installation, <strong>caboshandyman.com</strong> is ready to help — Monday to Saturday, 8am to 6pm.
       </p>
 
       <ul>
         <li><strong>Phone / WhatsApp:</strong> +52 612 169 8328</li>
         <li><strong>Email:</strong> caboshandymanservice@gmail.com</li>
         <li><strong>Service Area:</strong> Cabo San Lucas, Los Cabos</li>
-        <li><strong>Hours:</strong> Mon–Sat 8am–6pm · 24/7 for <a href="/property-care-plans" className="text-teal-600 hover:underline font-medium">members</a></li>
+        <li><strong>Hours:</strong> Mon–Sat 8am–6pm</li>
       </ul>
 
       <hr className="my-8" />

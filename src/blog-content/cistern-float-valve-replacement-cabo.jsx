@@ -133,11 +133,7 @@ export default function CisternFloatValveReplacementCaboArticle() {
         avoidable expense all at once.
       </p>
       <p>
-        This is exactly the kind of issue our{' '}
-        <a href="/property-care-plans" style={{ color: '#06756b', fontWeight: 600 }}>
-          Property Care Plan
-        </a>{' '}
-        catches. During monthly inspections we check cistern water levels, listen for unusual pump
+        This is exactly the kind of issue that a routine check catches. During inspections we check cistern water levels, listen for unusual pump
         cycling, and inspect accessible valves and fittings. A worn float valve costs a fraction of
         what a dry-arrival emergency costs — we'd rather catch it during a routine visit than get
         the call at midnight.
