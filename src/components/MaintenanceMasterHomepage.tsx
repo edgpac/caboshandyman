@@ -7,7 +7,7 @@ import SecureAIAssistant from './SecureAIAssistant';
 import ServiceMenuPopup from './ServiceMenuPopup';
 import ReviewsCarousel from './ReviewsCarousel';
 import BrandCarousel from './BrandCarousel';
-import GradientText from './GradientText';
+import HeroBrandTitle from './HeroBrandTitle';
 import kitchenImage from '../assets/modern-kitchen-remodel.webp';
 import bathroomImage from '../assets/luxury-bathroom.webp';
 import officeImage from '../assets/commercial-office.webp';
@@ -240,18 +240,20 @@ export default function CabosHandymanHomepage() {
                 {/* Main name */}
                 <div ref={heroNameRef}>
                   {/* Mobile/tablet: stacked. Desktop: one line */}
-                  <GradientText className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-none tracking-tight">
-                    <span className="block lg:inline">CABOS</span>
-                    <span className="block lg:inline lg:ml-4">HANDYMAN</span>
-                  </GradientText>
+                  <HeroBrandTitle
+                    text="CABOS HANDYMAN"
+                    stackOnMobile
+                    className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-none tracking-tight text-[#060a14]"
+                  />
                 </div>
 
                 {/* & Remodeling with decorative lines */}
                 <div ref={heroSubBrandRef} className="flex items-center justify-center gap-2 sm:gap-3 mt-3">
                   <div className="h-px flex-1 max-w-[40px] sm:max-w-[60px] bg-gradient-to-r from-transparent to-[#049d8e]" />
-                  <GradientText className="text-sm sm:text-base md:text-xl lg:text-2xl font-bold tracking-widest sm:tracking-[0.25em] md:tracking-[0.35em] uppercase">
-                    &nbsp;&amp;&nbsp;Remodeling
-                  </GradientText>
+                  <HeroBrandTitle
+                    text="& REMODELING"
+                    className="text-sm sm:text-base md:text-xl lg:text-2xl font-bold tracking-widest sm:tracking-[0.25em] md:tracking-[0.35em] uppercase text-[#06756b]"
+                  />
                   <div className="h-px flex-1 max-w-[40px] sm:max-w-[60px] bg-gradient-to-l from-transparent to-[#049d8e]" />
                 </div>
 
