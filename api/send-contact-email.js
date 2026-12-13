@@ -175,7 +175,7 @@ export default async function handler(req, res) {
           <div style="background: #fff3cd; padding: 15px; border-radius: 8px; margin: 20px 0;">
             <h3 style="margin-top: 0; color: #333;">Need Immediate Assistance?</h3>
             <p style="margin: 5px 0;">📱 <strong>Call/WhatsApp:</strong> <a href="tel:+526121698328" style="color: #02af9f;">+52 612 169 8328</a></p>
-            <p style="margin: 5px 0;">⚡ <strong>Emergency Service:</strong> Available 24/7</p>
+            <p style="margin: 5px 0;">⚡ <strong>Service Hours:</strong> Mon–Sat 8am–6pm</p>
             <p style="margin: 5px 0;">📧 <strong>Email:</strong> <a href="mailto:caboshandymanservice@gmail.com" style="color: #02af9f;">caboshandymanservice@gmail.com</a></p>
           </div>
           

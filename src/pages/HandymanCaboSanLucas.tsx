@@ -68,7 +68,7 @@ export default function HandymanCaboSanLucas() {
               Professional Handyman Service in Cabo San Lucas
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed">
-              Your trusted local handyman with 20+ years of experience and 600+ completed projects. Residential, commercial, and vacation rental services. 24/7 emergency response for Property Care Plan members.
+              Your trusted local handyman with 20+ years of experience and 600+ completed projects. Residential, commercial, and vacation rental services. Emergency service Monday–Saturday, 8am–6pm.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
               <a
@@ -92,10 +92,6 @@ export default function HandymanCaboSanLucas() {
               <div className="flex items-center gap-2">
                 <CheckCircle2 size={20} />
                 <span className="font-semibold">600+ Projects</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Clock size={20} />
-                <span className="font-semibold">24/7 Emergency for Members</span>
               </div>
             </div>
           </div>
@@ -144,17 +140,6 @@ export default function HandymanCaboSanLucas() {
                 </div>
               </div>
 
-              <div className="flex gap-4">
-                <div className="flex-shrink-0">
-                  <div className="bg-teal-100 w-12 h-12 rounded-full flex items-center justify-center">
-                    <Clock className="text-teal-600" size={24} />
-                  </div>
-                </div>
-                <div>
-                  <h3 className="font-bold text-gray-900 mb-2">24/7 Emergency Service for Members</h3>
-                  <p className="text-gray-600">Emergencies don't wait for business hours. Property Care Plan members get 24/7 emergency response with 30-minute arrival time for critical situations.</p>
-                </div>
-              </div>
 
               <div className="flex gap-4">
                 <div className="flex-shrink-0">
@@ -228,7 +213,7 @@ export default function HandymanCaboSanLucas() {
                   <Droplet className="text-cyan-600" size={28} />
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-cyan-600 transition-colors">Plumbing Services</h3>
-                <p className="text-gray-600 mb-3">Emergency plumbing (24/7 for Property Care members). Repairs, installations, and water heater service. Licensed plumbers.</p>
+                <p className="text-gray-600 mb-3">Emergency plumbing (Mon–Sat 8am–6pm). Repairs, installations, and water heater service. Licensed plumbers.</p>
                 <div className="flex items-center gap-2 text-cyan-600 font-semibold">
                   <span>Learn More</span>
                   <ArrowRight size={18} />
@@ -263,7 +248,7 @@ export default function HandymanCaboSanLucas() {
                 <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="text-teal-600 flex-shrink-0 mt-1" size={16} />
-                    <span>Emergency plumbing (24/7 for members)</span>
+                    <span>Emergency plumbing (Mon–Sat 8am–6pm)</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="text-teal-600 flex-shrink-0 mt-1" size={16} />
@@ -546,7 +531,7 @@ export default function HandymanCaboSanLucas() {
                       For larger projects, we provide free written estimates with detailed scope of work. Package pricing is available when you bundle multiple services (furniture assembly + TV mounting + ceiling fan installation, for example).
                     </p>
                     <p>
-                      <strong>Property Care Plan members</strong> receive discounted rates and priority scheduling. Call <a href="tel:+526121698328" className="text-teal-600 hover:underline font-medium">+52 612 169 8328</a> for a free quote on your specific project.
+                      Call <a href="tel:+526121698328" className="text-teal-600 hover:underline font-medium">+52 612 169 8328</a> for a free quote on your specific project.
                     </p>
                   </div>
                 )}
@@ -606,7 +591,6 @@ export default function HandymanCaboSanLucas() {
                     <ul className="list-disc list-inside space-y-1 mb-3 ml-4">
                       <li>Same-day emergency response for rental turnovers</li>
                       <li>Between-guest maintenance visits</li>
-                      <li>Monthly Property Care Plans starting at $99/month</li>
                       <li>Bilingual communication with property managers and guests</li>
                       <li>Understanding of Airbnb/VRBO standards for 5-star ratings</li>
                     </ul>
@@ -669,10 +653,9 @@ export default function HandymanCaboSanLucas() {
                 {openQuestion === 'faq5' && (
                   <div className="px-6 pb-6 text-gray-700 leading-relaxed">
                     <p className="mb-3">
-                      Response times depend on your Property Care Plan status:
+                      Response times depend on the type of job:
                     </p>
                     <ul className="list-disc list-inside space-y-2 mb-3 ml-4">
-                      <li><strong>Property Care Members:</strong> 24/7 emergency service with 30-minute response time for critical situations (flooding, electrical hazards, AC failure in summer)</li>
                       <li><strong>Non-Members:</strong> Same-day or next-day service during business hours (Mon–Sat 8am–6pm), with emergency service available for urgent situations at premium rates</li>
                     </ul>
                     <p className="mb-3">
@@ -725,244 +708,6 @@ export default function HandymanCaboSanLucas() {
             )}
           </div>
 
-          {/* Property Care Plans CTA */}
-          <div className="mb-12 bg-gradient-to-br from-purple-50 to-indigo-50 border-2 border-purple-200 rounded-2xl p-8 md:p-12">
-            <div className="max-w-4xl mx-auto">
-              <div className="text-center mb-8">
-                <div className="inline-flex items-center gap-2 bg-purple-100 px-4 py-2 rounded-full mb-4">
-                  <Shield className="text-purple-600" size={20} />
-                  <span className="text-purple-900 font-semibold text-sm">STRESS-FREE PROPERTY OWNERSHIP</span>
-                </div>
-                <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                  Property Care Plans:<br />Your On-Call Handyman Team
-                </h2>
-                <p className="text-xl text-gray-700 leading-relaxed">
-                  Stop scrambling to find a handyman every time something breaks.<br />Property Care Plans can be tailored to your property’s needs.
-                </p>
-              </div>
-
-              <div className="grid md:grid-cols-3 gap-6 mb-8">
-
-                {/* Basic Care - $99/mo */}
-                <div className="bg-white rounded-xl p-6 border-2 border-orange-300 shadow-lg">
-                  <div className="text-center mb-4">
-                    <div className="text-3xl font-bold text-orange-600 mb-1">$99/mo</div>
-                    <div className="text-sm text-gray-600">Basic Care</div>
-                  </div>
-                  <ul className="space-y-3 text-sm text-gray-700">
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>Priority scheduling</strong> (within 24-48 hours)</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>10% discount</strong> on all labor</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>1 FREE diagnostic visit/month</strong> ($60 value)</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>1 FREE drain unclog</strong> per month</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>AC filter cleaning</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Smoke detector battery checks & replacement</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Light bulb replacement (up to 5 bulbs/month)</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Door & cabinet hardware tightening</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-orange-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Window screen mesh repair (up to 2 screens/month)</span>
-                    </li>
-                  </ul>
-                  <p className="mt-4 text-xs text-gray-500 italic">Perfect for homeowners and single vacation rentals</p>
-                </div>
-
-                {/* Premium Care - $199/mo - HIGHLIGHTED */}
-                <div className="bg-gradient-to-br from-blue-600 to-cyan-700 rounded-xl p-6 shadow-xl transform scale-105 relative">
-                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-yellow-400 text-gray-900 px-4 py-1 rounded-full text-xs font-bold">
-                    MOST POPULAR
-                  </div>
-                  <div className="text-center mb-4">
-                    <div className="text-3xl font-bold text-white mb-1">$199/mo</div>
-                    <div className="text-sm text-cyan-100">Premium Care</div>
-                  </div>
-                  <ul className="space-y-3 text-sm text-white">
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>24/7 emergency service included</strong></span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>20% discount</strong> on all labor</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>2 FREE diagnostic visits/month</strong> ($120 value)</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>2 FREE drain unclogs</strong> per month</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Shower cartridge replacement</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Monthly faucet leak checks & cartridge service</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Window screen replacement (up to 4 screens/month)</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Toilet flapper/fill valve replacement</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Door lock lubrication & adjustment</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Ceiling fan switch & motor replacement</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-yellow-300 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Same-day service guarantee</span>
-                    </li>
-                  </ul>
-                  <p className="mt-4 text-xs text-cyan-100 italic">Best for vacation rentals and property managers</p>
-                </div>
-
-                {/* Elite Care - $299/mo */}
-                <div className="bg-white rounded-xl p-6 border-2 border-purple-300 shadow-lg">
-                  <div className="text-center mb-4">
-                    <div className="text-3xl font-bold text-purple-600 mb-1">$299/mo</div>
-                    <div className="text-sm text-gray-600">Elite Care</div>
-                  </div>
-                  <ul className="space-y-3 text-sm text-gray-700">
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>Everything in Premium, PLUS:</strong></span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>3 FREE diagnostic visits/month</strong> ($180 value)</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>25% discount</strong> on all labor</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>Unlimited drain unclogs</strong></span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Shower cartridge replacement (all bathrooms)</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Monthly toilet valve & flapper inspection/replacement</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Window screen replacement (unlimited)</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Pool skimmer basket cleaning (weekly)</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Exterior door weatherstripping replacement</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Smoke & CO detector full replacement (annually)</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Light fixture cleaning & bulb replacement (unlimited)</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Cabinet & drawer adjustment</span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span><strong>30-minute emergency response</strong></span>
-                    </li>
-                    <li className="flex items-start gap-2">
-                      <CheckCircle2 className="text-purple-600 flex-shrink-0 mt-0.5" size={16} />
-                      <span>Priority parts ordering</span>
-                    </li>
-                  </ul>
-                  <p className="mt-4 text-xs text-gray-500 italic">Ideal for luxury properties and multi-unit managers</p>
-                </div>
-
-              </div>
-
-              {/* ROI Comparison */}
-              <div className="bg-white rounded-lg p-6 mb-6">
-                <h3 className="font-bold text-gray-900 mb-3 text-center">Why Property Care Plans Save You Money</h3>
-                <div className="grid md:grid-cols-2 gap-4 text-sm text-gray-700">
-                  <div>
-                    <p className="font-semibold mb-2">Without Property Care (Typical Year):</p>
-                    <ul className="space-y-1 ml-4">
-                      <li>• 6 drain unclogs @ $60 each: <strong>$360</strong></li>
-                      <li>• 2 shower cartridge replacements: <strong>$240</strong></li>
-                      <li>• 4 window screen repairs: <strong>$200</strong></li>
-                      <li>• 15 hours labor @ $80/hr: <strong>$1,200</strong></li>
-                      <li>• 1 emergency call premium: <strong>$500</strong></li>
-                      <li className="pt-2 border-t border-gray-300"><strong>Total: $2,500+/year</strong></li>
-                    </ul>
-                  </div>
-                  <div>
-                    <p className="font-semibold mb-2">With Premium Property Care:</p>
-                    <ul className="space-y-1 ml-4">
-                      <li>• Monthly plan: <strong>$199/month</strong> = $2,388/year</li>
-                      <li>• 24 FREE diagnostic visits: <strong>$1,440 value</strong></li>
-                      <li>• 24 FREE drain unclogs: <strong>$1,440 value</strong></li>
-                      <li>• Cartridge & screen repairs: <strong>Included</strong></li>
-                      <li>• 20% labor discount: <strong>~$240 savings</strong></li>
-                      <li>• No emergency premiums: <strong>$500+ saved</strong></li>
-                      <li className="pt-2 border-t border-gray-300 text-green-700"><strong>Saves $1,500+/year + peace of mind</strong></li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-
-              {/* CTA Button */}
-              <div className="text-center">
-                <a
-                  href="/property-care-plans"
-                  className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-purple-600 to-indigo-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:from-purple-700 hover:to-indigo-700 transition-all shadow-xl"
-                >
-                  <Shield size={20} />
-                  View All Property Care Plans & Pricing
-                  <ArrowRight size={20} />
-                </a>
-                <p className="mt-4 text-sm text-gray-600">
-                  Questions? Call <a href="tel:+526121698328" className="text-purple-600 hover:underline font-medium">+52 612 169 8328</a> to discuss which plan is right for your property.
-                </p>
-              </div>
-            </div>
-          </div>
 
           {/* Final CTA */}
           <div className="bg-gradient-to-br from-[#2dd4bf] via-[#049d8e] to-[#06756b] rounded-2xl p-8 md:p-12 text-center text-white">

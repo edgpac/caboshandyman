@@ -142,7 +142,7 @@ export default function TopHandymanServicesLosCabos() {
     },
     {
       q: "What are your hours?",
-      a: "We operate Monday–Saturday, 8am–6pm (closed Sunday). Property Care Plan members get 24/7 emergency coverage for urgent situations outside those hours."
+      a: "We operate Monday–Saturday, 8am–6pm (closed Sunday)."
     },
     {
       q: "Can you compete with caboestatemgmt.com or other property management sites for handyman work?",
@@ -290,7 +290,7 @@ export default function TopHandymanServicesLosCabos() {
               {
                 icon: <Clock className="w-8 h-8 text-teal-500" />,
                 title: "Fast Response",
-                desc: "Mon–Sat 8am–6pm, same-day service for most jobs. Property Care Plan members get 24/7 emergency coverage."
+                desc: "Mon–Sat 8am–6pm, same-day service for most jobs."
               },
               {
                 icon: <Shield className="w-8 h-8 text-teal-500" />,
@@ -354,7 +354,7 @@ export default function TopHandymanServicesLosCabos() {
             <li>Shower head and valve replacement</li>
           </ul>
           <p>
-            Emergency plumbing available Mon–Sat 8am–6pm. For 24/7 coverage, see our <a href="/property-care-plans">Property Care Plans</a>.
+            Emergency plumbing available Mon–Sat 8am–6pm.
           </p>
 
           <h2>Electrical Repairs in Los Cabos</h2>

@@ -1376,8 +1376,8 @@ export default async function handler(req, res) {
     const isEmergency = detectEmergency(description);
     if (isEmergency) {
       const message = isSpanish
-        ? "🚨 ¡Esto suena como una emergencia! Por favor llámenos AHORA MISMO al +52 612 169 8328 para asistencia inmediata. Tenemos un tiempo de respuesta de 30 minutos y estamos disponibles 24/7. ¡No espere - llame ahora!"
-        : "🚨 This sounds like an emergency! Please call us RIGHT NOW at +52 612 169 8328 for immediate assistance. We have a 30-minute response time and are available 24/7. Don't wait - call now!";
+        ? "🚨 ¡Esto suena como una emergencia! Por favor llámenos AHORA MISMO al +52 612 169 8328 para asistencia inmediata. Tenemos un tiempo de respuesta de 30 minutos y atendemos de lunes a sábado, 8am a 6pm. ¡No espere - llame ahora!"
+        : "🚨 This sounds like an emergency! Please call us RIGHT NOW at +52 612 169 8328 for immediate assistance. We have a 30-minute response time and are available Monday–Saturday, 8am–6pm. Don't wait - call now!";
 
       return res.status(200).json({
         success: true,
@@ -1395,8 +1395,8 @@ export default async function handler(req, res) {
         cost_estimate: {
           service_call_fee: 60,
           emergency_note: isSpanish
-            ? "Servicio de emergencia 24/7 disponible - misma tarifa día y noche"
-            : "24/7 emergency service available - same rates day and night"
+            ? "Servicio de emergencia de lunes a sábado, 8am–6pm"
+            : "Emergency service Monday–Saturday, 8am–6pm"
         },
         pricing: [],
         stores: []

@@ -91,6 +91,9 @@
   ],
   "rewrites": [
     { "source": "/carpentry-cabo-san-lucas", "destination": "/api/gone" },
+    { "source": "/property-care-plans", "destination": "/api/gone" },
+    { "source": "/plans/plans-en.html", "destination": "/api/gone" },
+    { "source": "/plans/planes-es.html", "destination": "/api/gone" },
     { "source": "/cabinet-installation-cabo-san-lucas", "destination": "/api/gone" },
     { "source": "/cabinet-installation", "destination": "/api/gone" },
     { "source": "/carpintero-cabo-san-lucas", "destination": "/api/gone" },

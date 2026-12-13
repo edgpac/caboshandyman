@@ -62,7 +62,7 @@ export default function ElectricalServicesCabo() {
     <>
       <SEO
         title="Electrical Services Cabo San Lucas | Licensed Electrician | Cabos Handyman"
-        description="Professional electrical services in Cabo San Lucas. Outlets, lighting, ceiling fans, panel upgrades. Licensed electricians, 24/7 emergency service for Property Care members. $60 diagnostic visit."
+        description="Professional electrical services in Cabo San Lucas. Outlets, lighting, ceiling fans, panel upgrades. Licensed electricians, emergency service Monday–Saturday, 8am–6pm. $60 diagnostic visit."
         canonicalUrl="/electrical-services-cabo"
         geoRegion="MX-BCS"
         geoPlacename="Cabo San Lucas"
@@ -337,13 +337,6 @@ export default function ElectricalServicesCabo() {
                 <h3 className="font-bold text-gray-900 mb-2">Safety First</h3>
                 <p className="text-gray-600 text-sm">Proper grounding, surge protection, and safety protocols on every job</p>
               </div>
-              <div className="text-center">
-                <div className="bg-yellow-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Clock className="text-yellow-600" size={32} />
-                </div>
-                <h3 className="font-bold text-gray-900 mb-2">24/7 Emergency Service for Members</h3>
-                <p className="text-gray-600 text-sm">For urgent electrical emergencies — available to Property Care Plan members</p>
-              </div>
             </div>
           </div>
 
@@ -368,7 +361,7 @@ export default function ElectricalServicesCabo() {
               </a>
             </div>
             <p className="text-yellow-100 mt-6 text-sm">
-              Serving Cabo San Lucas, Los Cabos • Licensed Electricians • 20+ Years Experience • 24/7 Emergency Service for Members
+              Serving Cabo San Lucas, Los Cabos • Licensed Electricians • 20+ Years Experience • Emergency Service Mon–Sat 8am–6pm
             </p>
           </div>
 

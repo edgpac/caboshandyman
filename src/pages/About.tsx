@@ -26,14 +26,9 @@ export default function About() {
         "Yes. We coordinate directly with your guests or property manager, schedule around check-in and check-out, and keep the interruption as short as possible. Afterward you receive a report showing what failed, what was repaired, and how long the guest was affected — so you can respond to a review or a refund request with facts rather than guesses. Protecting your rating is part of the job."
     },
     {
-      question: "What does a Property Care plan actually check every month?",
-      answer:
-        "A monthly walkthrough of every room and every system: plumbing and visible leaks, water pressure, electrical, AC, pool equipment, doors and windows, and the exterior for storm or water damage. You receive a photo report plus maintenance recommendations after each inspection. The purpose is catching problems early — a slow leak found on an inspection costs a fraction of the same leak discovered months later."
-    },
-    {
       question: "How fast can someone reach my property in an emergency in Cabo San Lucas?",
       answer:
-        "Property Care members get 24/7 emergency response, with a technician on-site within two hours for urgent problems like a burst pipe, an AC failure before a guest arrival, or storm damage. We take the call so you are not trying to find a contractor at 2am from a different time zone, and you get a message when the issue is resolved."
+        "We respond to urgent problems Monday through Saturday, 8am to 6pm, such as a burst pipe, an AC failure before a guest arrives, or storm damage. We take the call so you are not trying to find a contractor from a different time zone, and you get a message when the issue is resolved."
     }
   ];
 
@@ -162,9 +157,8 @@ export default function About() {
                 <div className="text-teal-100 font-medium">Google Rating</div>
               </div>
               <div>
-                <div className="text-4xl md:text-5xl font-bold mb-2">24/7</div>
-                <div className="text-teal-100 font-medium text-sm">Emergency Service*</div>
-                <div className="text-xs text-teal-200 mt-1">*For members</div>
+                <div className="text-4xl md:text-5xl font-bold mb-2">Mon–Sat</div>
+                <div className="text-teal-100 font-medium text-sm">8am–6pm Service Hours</div>
               </div>
             </div>
           </div>
@@ -219,7 +213,7 @@ export default function About() {
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Emergency Response</h3>
                 <p className="text-gray-700">
-                  Property Care Plan members get 24/7 emergency service with guaranteed response times. Because plumbing emergencies and AC failures don't wait for business hours.
+                  We handle urgent repairs Monday through Saturday, 8am to 6pm, including plumbing emergencies and AC failures.
                 </p>
               </div>
 
@@ -248,7 +242,7 @@ export default function About() {
               <div className="bg-gray-50 rounded-lg p-6 border border-gray-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Full-Time Residents</h3>
                 <p className="text-gray-600">
-                  From routine home repairs to major property improvements, we're your go-to team. Predictable pricing with Property Care Plans gives you peace of mind and priority service when you need it.
+                  From routine home repairs to major property improvements, we're your go-to team. Clear pricing and reliable service when you need it.
                 </p>
               </div>
               <div className="bg-gray-50 rounded-lg p-6 border border-gray-200">
@@ -284,11 +278,7 @@ export default function About() {
               ))}
             </div>
             <p className="text-center text-gray-700 mt-8">
-              See what's covered in a{' '}
-              <a href="/property-care-plans" className="text-[#06756b] font-semibold hover:underline">
-                Cabo Property Care plan
-              </a>
-              , or{' '}
+              Questions about your property?{' '}
               <a href="/contact" className="text-[#06756b] font-semibold hover:underline">
                 tell us about your property
               </a>

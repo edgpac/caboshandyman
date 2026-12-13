@@ -105,7 +105,7 @@ export default function YourArticleFunctionName() {
     "title": "Professional Handyman Services in Cabo San Lucas: Your Complete Guide",
     "slug": "professional-handyman-services-cabo-san-lucas",
     "publishDate": "2025-12-10",
-    "description": "Complete guide to professional handyman services in Cabo San Lucas. 20+ years experience, 600+ projects completed, 24/7 emergency service.",
+    "description": "Complete guide to professional handyman services in Cabo San Lucas. 20+ years experience, 600+ projects completed, emergency service Mon–Sat 8am–6pm.",
     "category": "Services",
     "author": "Cabos Handyman"
   },
@@ -229,7 +229,7 @@ Always mention throughout the article:
 - **Website:** caboshandyman.com
 - **Phone:** +52 612 169 8328
 - **Email:** caboshandymanservice@gmail.com
-- **Service details:** 20+ years experience, 600+ projects, 24/7 emergency service, $100 service call
+- **Service details:** 20+ years experience, 600+ projects, emergency service Mon–Sat 8am–6pm, $100 service call
 
 ---
 
@@ -264,7 +264,7 @@ Always mention throughout the article:
 - Residential handyman services
 - Commercial property maintenance
 - HOA and community services
-- Emergency repairs (24/7)
+- Emergency repairs (Mon–Sat 8am–6pm)
 - Kitchen remodeling
 - Bathroom renovations
 - TV mounting

@@ -2,7 +2,7 @@ export default function DryPTrapsVacantHomePestsCaboArticle() {
   return (
     <>
       <p className="lead">
-        We arrived at one of our Property Care Plan clients' homes in Cabo San Lucas for a routine
+        We arrived at a client's home in Cabo San Lucas for a routine
         visit and immediately knew something was wrong. Gnats — everywhere. On the floors, crawling
         across the AC unit, packed into the filters. The home had been empty for about four weeks. No
         broken windows, no open doors, no obvious point of entry. The house looked sealed from the
@@ -130,7 +130,7 @@ export default function DryPTrapsVacantHomePestsCaboArticle() {
         </li>
       </ul>
 
-      <h2>This Is Exactly What the Property Care Plan Is For</h2>
+      <h2>Why Vacant Homes Need Regular Visits</h2>
       <p>
         This client's home wasn't neglected in any obvious way — it was locked, clean, and in good
         condition. But four weeks without a visit in Cabo's climate was enough for a small, invisible
@@ -138,11 +138,7 @@ export default function DryPTrapsVacantHomePestsCaboArticle() {
         also damaged the AC system.
       </p>
       <p>
-        Our{' '}
-        <a href="/property-care-plans" style={{ color: '#06756b', fontWeight: 600 }}>
-          Property Care Plan
-        </a>{' '}
-        includes a visit every month — or more frequently on higher-tier plans. Every visit includes
+        Regular visits make the difference. A check every month includes
         running water through all drains, checking AC filters, inspecting for any signs of pest entry,
         and sending you a photo report so you know exactly what was found and what was done. For a
         property sitting empty in Cabo's heat, that monthly visit is what stands between a clean home

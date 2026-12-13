@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import gsap from 'gsap';
-import { Phone, Mail, MapPin, ArrowRight, MessageCircle, Shield, Menu, ChevronDown } from 'lucide-react';
+import { Phone, Mail, MapPin, ArrowRight, MessageCircle, Menu, ChevronDown } from 'lucide-react';
 import Footer from './Footer';
 import SEO from './SEO';
 import SecureAIAssistant from './SecureAIAssistant';
@@ -13,7 +13,6 @@ import bathroomImage from '../assets/luxury-bathroom.webp';
 import officeImage from '../assets/commercial-office.webp';
 import communityImage from '../assets/community-center.webp';
 import homeImage from '../assets/home-addition.webp';
-import propertyCareImage from '../assets/cabo-property-care.webp';
 import { aggregateRatingSchema, projectsCompletedLabel, yearsExperienceLabel, googleRatingSentence, projectsSinceLabel } from '../config/businessStats';
 
 export default function CabosHandymanHomepage() {
@@ -66,15 +65,6 @@ export default function CabosHandymanHomepage() {
       category: "HOA",
       image: communityImage,
       alt: "Community center construction and maintenance project in Cabo San Lucas for HOA and residential communities by Cabos Handyman"
-    },
-    {
-      name: "Cabo Property Care",
-      category: "Property Services",
-      image: propertyCareImage,
-      alt: "Property inspection and maintenance visit in Cabo San Lucas, with a technician documenting a home condition check as part of a Cabo Property Care plan by Cabos Handyman",
-      tagline: "Your property. Checked. Maintained. Protected.",
-      href: "/property-care-plans",
-      cta: "View Property Care →"
     }
   ];
 
@@ -127,8 +117,7 @@ export default function CabosHandymanHomepage() {
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bathroom Remodeling" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "TV Mounting" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceiling Fan Installation" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Furniture Assembly" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Property Care Plans" } }
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Furniture Assembly" } }
       ]
     }
   };
@@ -177,13 +166,6 @@ export default function CabosHandymanHomepage() {
                   Services & Pricing
                 </a>
                 <a
-                  href="/property-care-plans"
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-bold hover:from-purple-600 hover:to-indigo-600 transition shadow-lg"
-                >
-                  <Shield size={18} />
-                  Property Care
-                </a>
-                <a
                   href="/contact"
                   className="flex items-center gap-2 bg-primary hover:bg-primary-hover text-primary-foreground px-4 py-2 rounded-lg transition-colors font-semibold"
                 >
@@ -216,14 +198,6 @@ export default function CabosHandymanHomepage() {
                   className="flex items-center gap-2 text-primary hover:text-primary-hover transition-colors font-semibold py-3 px-4 rounded-lg hover:bg-dark-surface"
                 >
                   Services & Pricing
-                </a>
-                <a
-                  href="/property-care-plans"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className="flex items-center gap-2 px-4 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-bold hover:from-purple-600 hover:to-indigo-600 transition shadow-lg"
-                >
-                  <Shield size={18} />
-                  Property Care
                 </a>
                 <a
                   href="/contact"
@@ -321,7 +295,7 @@ export default function CabosHandymanHomepage() {
             <div className="text-center mb-16">
               <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">We Build Projects That Last</h2>
               <p className="text-xl text-gray-900 max-w-2xl mx-auto">
-                From individual repairs and renovations to ongoing property care, we help Cabo property owners keep their homes and businesses in excellent condition.
+                From individual repairs and renovations to ongoing upkeep, we help Cabo property owners keep their homes and businesses in excellent condition.
               </p>
               <p className="mt-4 text-base font-semibold text-[#06756b]">
                 {googleRatingSentence} &middot; {projectsSinceLabel}
@@ -387,65 +361,29 @@ export default function CabosHandymanHomepage() {
         {/* Reviews Carousel - REPLACES Partners Section */}
         <ReviewsCarousel />
 
-        {/* CTA Section - Care Plans Focus */}
+
+        {/* CTA Section */}
         <section className="py-16 bg-gradient-to-br from-[#2dd4bf] via-[#049d8e] to-[#06756b]">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center text-white">
-
-              {/* Updated Title - Subscription Focus */}
               <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                One monthly plan, so you can stop thinking about your property and start enjoying it.
+                Need a handyman in Cabo San Lucas?
               </h2>
-
-              {/* Updated Subtitle */}
               <p className="text-xl mb-8 text-white/90">
-                Preventive maintenance from <strong>$99/month</strong>, includes a <strong>FREE monthly unclog</strong>.
-                <br />Pay annually and <strong>get 1 month FREE</strong>, so you can save while we handle the rest.
+                Tell us what you need and we'll schedule a visit.
               </p>
-
-              {/* Annual Savings Highlight */}
-              <div className="inline-block bg-white/20 backdrop-blur-sm rounded-lg px-6 py-3 mb-8">
-                <div className="text-sm font-semibold mb-1">💰 ANNUAL PARTNER SAVINGS</div>
-                <div className="flex flex-wrap justify-center gap-6 text-sm">
-                  <div>
-                    <strong>Basic:</strong> Save $99/year
-                  </div>
-                  <div>
-                    <strong>Premium:</strong> Save $199/year
-                  </div>
-                  <div>
-                    <strong>Elite:</strong> Save $299/year
-                  </div>
-                </div>
-              </div>
-
-              {/* Two Buttons Side by Side */}
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-
-                {/* Button 1: View Property Care Plans (Primary) */}
-                <a
-                  href="/property-care-plans"
-                  className="inline-flex items-center justify-center px-8 py-4 bg-white text-[#06756b] font-bold text-lg rounded-lg hover:bg-gray-100 transition shadow-lg min-w-[250px]"
-                >
-                  <span className="mr-2">🛡️</span>
-                  View Property Care Plans
-                </a>
-
-                {/* Button 2: Scheduling Assistant (Existing - Secondary) */}
                 <button
                   onClick={() => openAIAssistant('services')}
-                  className="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-[#049d8e] to-[#06756b] text-white font-bold text-lg rounded-lg hover:opacity-90 transition border-2 border-white min-w-[250px]"
+                  className="inline-flex items-center justify-center px-8 py-4 bg-white text-[#06756b] font-bold text-lg rounded-lg hover:bg-gray-100 transition shadow-lg"
                 >
                   <span className="mr-2">💬</span>
                   Scheduling Assistant
                 </button>
               </div>
-
-              {/* Desktop Note */}
               <p className="text-sm text-white/70 mt-6">
                 Diagnostic visits from $60 USD for most repairs.
               </p>
-
             </div>
           </div>
         </section>

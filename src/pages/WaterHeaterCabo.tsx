@@ -81,7 +81,6 @@ export default function WaterHeaterCabo() {
                     'Bilingual service (English & Spanish)',
                     'Same-day service available',
                     '1-year workmanship warranty',
-                    'Property Care members: 24/7 priority',
                   ].map(item => (
                     <li key={item} className="flex items-center gap-2">
                       <CheckCircle2 className="text-orange-500 shrink-0" size={16} />

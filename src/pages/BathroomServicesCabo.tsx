@@ -358,13 +358,6 @@ export default function BathroomServicesCabo() {
                 <h3 className="font-bold text-gray-900 mb-2">Licensed & Insured</h3>
                 <p className="text-gray-600 text-sm">Fully licensed for plumbing, electrical, and tile work in Mexico</p>
               </div>
-              <div className="text-center">
-                <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Clock className="text-blue-600" size={32} />
-                </div>
-                <h3 className="font-bold text-gray-900 mb-2">24/7 Emergency Service for Members</h3>
-                <p className="text-gray-600 text-sm">For urgent bathroom plumbing emergencies — available to Property Care Plan members</p>
-              </div>
             </div>
           </div>
 

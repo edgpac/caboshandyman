@@ -16,7 +16,7 @@ Professional website for Maintenance Master - Ventura County's premier construct
 
 - Residential Construction & Remodeling
 - Commercial Construction Projects
-- 24/7 Emergency Services (Water Damage, Fire Restoration)
+- Emergency Services, Monday–Saturday 8am–6pm (Water Damage, Fire Restoration)
 - HOA & Property Maintenance
 - Kitchen & Bathroom Renovations
 
